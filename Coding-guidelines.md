@@ -17,6 +17,6 @@ Coding style should be consistent in the implementation. So things are always do
    String s = 'Humidity: ' + humidity + '%';
    ```
 * **If statements**  
-  * Can an be in a single line if there is only one line (unless the line is too long). There should always be an else statement that follows an if statement.
+  * Can an be in a single line if there is only one line (unless the line is too long).
 * **Comments** 
    * Should be made if something is unclear or could possibly be unclear. 
