@@ -1,3 +1,5 @@
+Many things can be developed further in the application. However the most important parts should always be developed first, like steps 1, 2 and 3. Before going into developing other things. 
+
 1. **Tests** should be added to the code base. Starting with unit tests, then integration tests and finally end to end tests. 
 
 2. **Continuous Integration** should be used when the tests have been properly built. A solid pipeline should be constructed that runs the tests and possibly deploys the application.
